@@ -1,0 +1,19 @@
+# Visual Studio build outputs
+bin/
+obj/
+*.user
+*.suo
+*.vspscc
+*.vssscc
+.vs/
+
+# VB project files (optional — include .vbproj if you want)
+*.vbproj.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.sublime-workspace
